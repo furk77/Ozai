@@ -1,0 +1,7 @@
+sounddevice
+scipy
+numpy
+openai
+torch
+python-dotenv
+openai-whisper
