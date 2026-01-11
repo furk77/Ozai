@@ -1,5 +1,3 @@
-# audio/tts_openai.py
-
 from openai import OpenAI
 from pathlib import Path
 import sounddevice as sd

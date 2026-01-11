@@ -1,5 +1,3 @@
-# audio/stt.py
-
 import whisper
 from pathlib import Path
 

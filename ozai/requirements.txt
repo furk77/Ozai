@@ -1,7 +1,7 @@
-sounddevice
-scipy
-numpy
-openai
-torch
-python-dotenv
-openai-whisper
+sounddevice>=0.4.6
+scipy>=1.11
+numpy>=1.26
+openai>=1.0.0
+torch>=2.0
+python-dotenv>=1.0
+openai-whisper>=202311

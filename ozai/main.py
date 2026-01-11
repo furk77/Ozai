@@ -1,5 +1,3 @@
-# main.py
-
 from audio.recorder import record_audio
 from audio.stt import SpeechToText
 from llm.client import LLMClient

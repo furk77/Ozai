@@ -1,5 +1,3 @@
-# audio/recorder.py
-
 import sounddevice as sd
 import numpy as np
 from scipy.io.wavfile import write
@@ -23,7 +21,7 @@ def record_audio(output_path: str = "input.wav",
         Path to the saved audio file
     """
 
-    print("🎤 Recording... Speak now.")
+    print("Recording... Speak now.")
     
     audio = sd.rec(
         int(duration * sample_rate),
@@ -34,7 +32,7 @@ def record_audio(output_path: str = "input.wav",
 
     sd.wait()  # Wait until recording is finished
 
-    print("✅ Recording finished.")
+    print("Recording finished.")
 
     # Normalize audio
     audio = np.squeeze(audio)

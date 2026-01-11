@@ -1,5 +1,3 @@
-# llm/memory.py
-
 class ConversationMemory:
     def __init__(self, system_prompt: str):
         self.messages = [
